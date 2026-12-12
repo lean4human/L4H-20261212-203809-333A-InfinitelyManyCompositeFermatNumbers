@@ -9,5 +9,33 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-203809-333A-InfinitelyManyCompositeFermatNumbers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many composite Fermat numbers?",
+          "title": "Infinitely many composite Fermat numbers",
+          "value": "A proof would establish composite Fermat numbers at arbitrarily large indices. A disproof would establish that all sufficiently late terms of the sequence are prime."
+        },
+        "zh": {
+          "statement": "费马数中是否有无穷多个合数？",
+          "title": "费马合数是否有无穷多个",
+          "value": "证明该命题就能确认任意下标之后都有合数项。否证该命题则能确认从某个下标起每一项都是素数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Wikipedia contributors"
+        ],
+        "locator": "Fermat number, revision of April 21, 2025, Primality, third listed open question.",
+        "path": "README.md",
+        "prior_credit": "The cited revision records the question without an individual attribution. Leonhard Euler proved the fifth-index Fermat number composite in 1732. Reklle, Calle Sönne, and Paul Lezeau are credited on the 2025 Formal Conjectures import.",
+        "revision": "59798042284d4f6d639665ea32d40cc74d6c7bd2",
+        "sha256": "31f6ff8fea425552042f4c8dbb03c22bf9f94ee09b30e37215ca71a56840e1bf"
+      },
+      "state": "preparing",
+      "target_digest": "f955933a6c16e5945a035cbe62aa78e68eea74936f991f4eb124d94ea71f091e"
+    }
+  }
 }

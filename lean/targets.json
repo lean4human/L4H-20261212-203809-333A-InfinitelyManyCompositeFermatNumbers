@@ -24,6 +24,30 @@
           "value": "证明该命题就能确认任意下标之后都有合数项。否证该命题则能确认从某个下标起每一项都是素数。"
         }
       },
+      "review": {
+        "boundary_cases": "The terms at indices zero through four are 3, 5, 17, 257, and 65537, all prime. The term at index five is 4294967297, with factors 641 and 6700417.",
+        "correspondence": {
+          "conclusion": "The target asserts that the subtype of natural indices with composite Fermat values is infinite.",
+          "correspondence": "Each index in the subtype represents one composite Fermat number. Strict increase makes this correspondence a bijection onto the composite Fermat values.",
+          "definitions": "A Fermat number is two raised to the power of two raised to its index, plus one. Compositeness means being greater than one and nonprime.",
+          "hypotheses": "The indices range over all natural numbers starting at zero. The strictly increasing Fermat sequence has every value at least three.",
+          "reviewer": "site-review-v6vVrf-2E6YtHYDnmfDtJUfEYbykgv3fWx_HCiRPwJY",
+          "scope": "The target covers the third source question in full. The questions about all indices greater than four, infinitude of Fermat primes, and failure of squarefreeness have separate source entries.",
+          "source_statement": "The third open question in Primality at Wikipedia revision 1286710738 asks whether there are infinitely many composite Fermat numbers."
+        },
+        "dependencies": "The frozen file imports Mathlib for the natural-number prime predicate and the Infinite predicate. The pinned Formal Conjectures declaration gives the same open question, and Mathlib supplies the equivalence between generic primality and Nat.Prime on natural numbers.",
+        "domains": "The index, both exponents, and the value passed to Nat.Prime are natural numbers. In both languages the domain starts at zero.",
+        "evidence": {
+          "audit_sha256": "2eecd16ee6bbfc4495b4781eac083198bd8ec263f3a1893ae22431e0ed32fbd4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3eb94b1f21584eedddfba713609a37fec654f157180fbd3c4b20270257cb5075"
+        },
+        "nonvacuity": "The composite subtype contains five as an index and excludes the five earlier indices. This checks membership on both sides of the predicate. Infinitude requires composite indices beyond every bound.",
+        "preparer": "site-publication-78619bd3d78c7222131374034ecccd412ee69f46",
+        "reviewer": "site-review-v6vVrf-2E6YtHYDnmfDtJUfEYbykgv3fWx_HCiRPwJY",
+        "source_sha256": "a284079ae71bc79f97d48b229500b9b90d4f8cf5135821db8c47c3dc54be26e4",
+        "target_digest": "f955933a6c16e5945a035cbe62aa78e68eea74936f991f4eb124d94ea71f091e"
+      },
       "source": {
         "authors": [
           "Wikipedia contributors"
@@ -34,7 +58,7 @@
         "revision": "78619bd3d78c7222131374034ecccd412ee69f46",
         "sha256": "a284079ae71bc79f97d48b229500b9b90d4f8cf5135821db8c47c3dc54be26e4"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "f955933a6c16e5945a035cbe62aa78e68eea74936f991f4eb124d94ea71f091e"
     }
   }

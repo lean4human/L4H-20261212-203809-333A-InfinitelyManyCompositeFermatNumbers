@@ -1,3 +1,19 @@
+# Infinitely many composite Fermat numbers
+
+## Original statement
+
+Are there infinitely many composite Fermat numbers?
+
+## Source or original work
+
+Wikipedia contributors, Fermat number, revision of April 21, 2025, Primality, third open question. The same question appears in Formal Conjectures.
+
+## Definitions and assumptions
+
+For each $n\in\mathbb{N}=\{0,1,2,\ldots\}$, the Fermat number is $F_n=2^{2^n}+1$. A composite number is an integer greater than one that is not prime.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)

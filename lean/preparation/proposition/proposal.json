@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Are there infinitely many composite Fermat numbers?",
+      "id": "infinitely-many-composite-terms",
+      "lean_fragment": "Infinite {n : ℕ | ¬ Nat.Prime (2 ^ (2 ^ n) + 1)}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$n\\in\\mathbb{N}=\\{0,1,2,\\ldots\\}$",
+      "id": "natural-number-index",
+      "lean_fragment": "n : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$F_n=2^{2^n}+1$",
+      "id": "fermat-number-definition",
+      "lean_fragment": "2 ^ (2 ^ n) + 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "A composite number is an integer greater than one that is not prime.",
+      "id": "composite-number-predicate",
+      "lean_fragment": "¬ Nat.Prime (2 ^ (2 ^ n) + 1)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-78619bd3d78c7222131374034ecccd412ee69f46",
+  "reading": {
+    "en": {
+      "contribution": "A proof would show that composite Fermat numbers occur beyond every index. A disproof would show that every term from some index onward is prime. Finiteness of the Fermat primes would suffice for a proof. Infinitely many Fermat primes would still leave open whether there are infinitely many composite terms.",
+      "credit": "Wikipedia contributors recorded this question without naming an individual proposer. Euler established the first composite example in 1732. Reklle, Calle Sönne, and Paul Lezeau contributed the Formal Conjectures entry. Boklan and Conway gave a probabilistic argument about the scarcity of further Fermat primes.",
+      "motivation": "The first five Fermat numbers are prime. Euler found a factor of the term at index five, the first composite term in the sequence. Further composite examples are known, and the question asks whether they keep occurring beyond every index.",
+      "statement": "Are there infinitely many composite Fermat numbers?",
+      "title": "Infinitely many composite Fermat numbers"
+    },
+    "zh": {
+      "contribution": "若能证明原命题，就说明无论下标多大，之后总能找到合数。若能否证原命题，就说明从某一项起每一项都是素数。费马素数只有有限多个足以推出原命题。即使费马素数有无穷多个，费马合数仍可能有无穷多个，也可能只有有限多个。",
+      "credit": "维基百科编者记录了这一问，该条目没有为此问指名个人提问者。欧拉于1732 年证实了第一个合数实例。Reklle、Calle Sönne 和 Paul Lezeau 参与了 Formal Conjectures 的收录。博克兰和康威用概率方法分析了出现更多费马素数的可能性。",
+      "motivation": "从零编号的费马数列中，前五项都是素数。欧拉找到了下标为五的项的一个因子，这一项是数列中的第一个合数。此后还发现了其他合数实例，原题问的是任取多大的下标，之后是否总能找到合数。",
+      "statement": "费马数中是否有无穷多个合数？",
+      "title": "费马合数是否有无穷多个"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-203809-333A-InfinitelyManyCompositeFermatNumbers",
+  "review_scope": {
+    "boundary_cases": "The terms at indices zero through four are 3, 5, 17, 257, and 65537, all prime. The term at index five is 4294967297, with factors 641 and 6700417.",
+    "correspondence": {
+      "conclusion": "The target asserts that the subtype of natural indices with composite Fermat values is infinite.",
+      "correspondence": "Each index in the subtype represents one composite Fermat number. Strict increase makes this correspondence a bijection onto the composite Fermat values.",
+      "definitions": "A Fermat number is two raised to the power of two raised to its index, plus one. Compositeness means being greater than one and nonprime.",
+      "hypotheses": "The indices range over all natural numbers starting at zero. The strictly increasing Fermat sequence has every value at least three.",
+      "reviewer": "site-review-v6vVrf-2E6YtHYDnmfDtJUfEYbykgv3fWx_HCiRPwJY",
+      "scope": "The target covers the third source question in full. The questions about all indices greater than four, infinitude of Fermat primes, and failure of squarefreeness have separate source entries.",
+      "source_statement": "The third open question in Primality at Wikipedia revision 1286710738 asks whether there are infinitely many composite Fermat numbers."
+    },
+    "dependencies": "The frozen file imports Mathlib for the natural-number prime predicate and the Infinite predicate. The pinned Formal Conjectures declaration gives the same open question, and Mathlib supplies the equivalence between generic primality and Nat.Prime on natural numbers.",
+    "domains": "The index, both exponents, and the value passed to Nat.Prime are natural numbers. In both languages the domain starts at zero.",
+    "nonvacuity": "The composite subtype contains five as an index and excludes the five earlier indices. This checks membership on both sides of the predicate. Infinitude requires composite indices beyond every bound.",
+    "preparer": "site-publication-78619bd3d78c7222131374034ecccd412ee69f46",
+    "reviewer": "site-review-v6vVrf-2E6YtHYDnmfDtJUfEYbykgv3fWx_HCiRPwJY",
+    "source_sha256": "a284079ae71bc79f97d48b229500b9b90d4f8cf5135821db8c47c3dc54be26e4",
+    "target_digest": "f955933a6c16e5945a035cbe62aa78e68eea74936f991f4eb124d94ea71f091e"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "locator": "Fermat number, revision of April 21, 2025, Primality, third listed open question.",
+    "path": "README.md",
+    "prior_credit": "The cited revision records the question without an individual attribution. Leonhard Euler proved the fifth-index Fermat number composite in 1732. Reklle, Calle Sönne, and Paul Lezeau are credited on the 2025 Formal Conjectures import.",
+    "revision": "78619bd3d78c7222131374034ecccd412ee69f46",
+    "sha256": "a284079ae71bc79f97d48b229500b9b90d4f8cf5135821db8c47c3dc54be26e4"
+  },
+  "source_digest": "a284079ae71bc79f97d48b229500b9b90d4f8cf5135821db8c47c3dc54be26e4",
+  "sources": {
+    "README.md": {
+      "sha256": "a284079ae71bc79f97d48b229500b9b90d4f8cf5135821db8c47c3dc54be26e4"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\nInfinite {n : ℕ | ¬ Nat.Prime (2 ^ (2 ^ n) + 1)}\n)\n",
+    "state": "preparing",
+    "target_digest": "f955933a6c16e5945a035cbe62aa78e68eea74936f991f4eb124d94ea71f091e"
+  },
+  "target_id": "proposition"
+}

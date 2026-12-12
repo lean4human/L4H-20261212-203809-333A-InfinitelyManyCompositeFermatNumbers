@@ -31,8 +31,8 @@
         "locator": "Fermat number, revision of April 21, 2025, Primality, third listed open question.",
         "path": "README.md",
         "prior_credit": "The cited revision records the question without an individual attribution. Leonhard Euler proved the fifth-index Fermat number composite in 1732. Reklle, Calle Sönne, and Paul Lezeau are credited on the 2025 Formal Conjectures import.",
-        "revision": "59798042284d4f6d639665ea32d40cc74d6c7bd2",
-        "sha256": "31f6ff8fea425552042f4c8dbb03c22bf9f94ee09b30e37215ca71a56840e1bf"
+        "revision": "78619bd3d78c7222131374034ecccd412ee69f46",
+        "sha256": "a284079ae71bc79f97d48b229500b9b90d4f8cf5135821db8c47c3dc54be26e4"
       },
       "state": "preparing",
       "target_digest": "f955933a6c16e5945a035cbe62aa78e68eea74936f991f4eb124d94ea71f091e"

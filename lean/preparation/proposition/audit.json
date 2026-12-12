@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The target counts the composite term at index five. It excludes the prime terms at indices zero through four.",
+      "clause": "infinitely-many-composite-terms",
+      "conclusion": "Infinitely many qualifying indices give infinitely many distinct composite values because the Fermat sequence is injective. Finitely many qualifying indices give eventual primality.",
+      "definitions": "The subtype selects natural indices by the negation of primality of the Fermat value.",
+      "dependencies": "Lean provides the subtype, and importing Mathlib makes Infinite and Nat.Prime available. The comparison uses the statement of Fermat.infinite_fermat_composite in Formal Conjectures at commit 9bc65daced6ad17f08f3fada894af359ce75c38b.",
+      "hypotheses": "All indices are available, and there is no assumed distribution of primes or composites.",
+      "nonvacuity": "The factorization at index five exhibits an element of the subtype. The finite list of known composite examples cannot establish unboundedness.",
+      "quantifiers": "The subtype is infinite exactly when for every natural bound some larger index has a composite Fermat value.",
+      "scope_and_credit": "The cited Wikipedia revision records item three without naming an individual proposer. The adjacent credit to Eisenstein belongs to the question about infinitely many Fermat primes.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The index zero is in the ambient domain. Its value is three, so its index is excluded by the composite predicate.",
+      "clause": "natural-number-index",
+      "conclusion": "Every term of the original sequence has its index represented in the domain of the subtype.",
+      "definitions": "Lean's natural numbers start at zero and include every successive nonnegative integer.",
+      "dependencies": "Lean's natural-number type supplies this domain. The pinned upstream declaration has the same natural-number binder.",
+      "hypotheses": "The source uses the nonnegative indexing convention. The target imposes no extra lower bound on the index.",
+      "nonvacuity": "The ambient index set is infinite, and index five witnesses membership in the selected subtype.",
+      "quantifiers": "The binder lets n range over all natural numbers before the composite predicate selects indices.",
+      "scope_and_credit": "This is the indexing used in the frozen bilingual statement and in the prologue of Boklan and Conway's extended preprint.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The expression gives 3 at index zero, 65537 at index four, and 4294967297 at index five.",
+      "clause": "fermat-number-definition",
+      "conclusion": "The expression gives exactly the source's Fermat value at each index and is strictly increasing in the index.",
+      "definitions": "The inner power uses base two and exponent n. The outer power uses base two and the result of the inner power. The expression then adds one.",
+      "dependencies": "The expression expands Nat.fermatNumber in the Mathlib revision pinned by Formal Conjectures. That definition takes a natural index and returns a natural value.",
+      "hypotheses": "Nat.Prime takes a natural number, so the expression is interpreted with natural-number powers and addition.",
+      "nonvacuity": "The powers are defined at all natural indices, and every resulting value is at least three.",
+      "quantifiers": "The same expression is evaluated at every natural index in the subtype predicate.",
+      "scope_and_credit": "The formula is the one used in both Wikipedia revisions and in the extended preprint by Boklan and Conway.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The potentially exceptional values zero and one never occur. The value at index five is 641 times 6700417, and the five earlier values are prime.",
+      "clause": "composite-number-predicate",
+      "conclusion": "The predicate includes exactly the indices of composite Fermat numbers.",
+      "definitions": "For any integer above one, compositeness is equivalent to failure of primality. The Fermat values are natural numbers above one, so failure of Nat.Prime gives exactly that test.",
+      "dependencies": "Mathlib's Nat.prime_iff gives the equivalence of Nat.Prime and the generic Prime predicate for natural numbers.",
+      "hypotheses": "The inner power is at least one. The outer power is therefore at least two, and adding one makes every Fermat value at least three.",
+      "nonvacuity": "The predicate holds at index five by the factorization. It fails at index zero because three is prime.",
+      "quantifiers": "The predicate tests primality separately at each natural index.",
+      "scope_and_credit": "Boklan and Conway's prologue credits Euler with the factorization at index five in 1732 and lists the five initial primes. Their probabilistic analysis addresses scarcity of further primes.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3eb94b1f21584eedddfba713609a37fec654f157180fbd3c4b20270257cb5075",
+  "repository": "lean4human/L4H-20261212-203809-333A-InfinitelyManyCompositeFermatNumbers",
+  "reviewer_operation": "site-review-v6vVrf-2E6YtHYDnmfDtJUfEYbykgv3fWx_HCiRPwJY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Wikipedia revision 1286710738 of April 21, 2025 gives the exact question as item three under Primality. Revision 1387593521 of November 24, 2026 again lists item three as open. The pinned Formal Conjectures file repeats the sentence and declares Fermat.infinite_fermat_composite at lines 44–49 with an unfinished proof. The other three listed questions each have their own statement. Every Fermat value is at least three, and the values strictly increase. Consequently the subtype is infinite exactly when there are infinitely many distinct composite Fermat numbers. Its negation is equivalent to every sufficiently large index giving a prime. Finitely many prime indices would leave a composite tail and would prove the target. The partition into prime and composite indices allows both classes to be infinite in principle. Infinitely many prime indices alone leave the composite question open. Finite composite indices would force infinitely many prime indices. The first question about all indices above four would also imply this target. Boklan and Conway give verified examples and a probabilistic argument about the scarcity of further primes. The probabilistic estimate leaves the infinitude question open.",
+  "source_digest": "a284079ae71bc79f97d48b229500b9b90d4f8cf5135821db8c47c3dc54be26e4",
+  "target_id": "proposition"
+}
